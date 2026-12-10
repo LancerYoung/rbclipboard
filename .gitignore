@@ -1,0 +1,19 @@
+# 本仓库只发布编译好的安装包与宣传页，源码不进入版本库
+clipboard-rs/
+
+# 本地工作区数据
+.workbuddy/
+
+# 截图预览等临时产物
+.preview_*.png
+
+# 系统与编辑器杂物
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# 预览截图
+.p_*.png

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clipboard RS — Clipboard Manager for Windows</title>
-<meta name="description" content="Clipboard RS is a clipboard manager for Windows, written in pure Rust: seven formats recorded, a bottom-edge search sheet, full-text search, and paste that adapts to any input field. Everything stays on your machine.">
+<title><span data-i18n="t1">Clipboard RS — Clipboard Manager for Windows</span></title>
+<meta name="description" content="Clipboard RS is a clipboard manager for Windows, written in pure Rust: seven formats recorded, a bottom-edge search sheet, full-text search, and paste that adapts to any input field. Everything stays on your machine." data-i18n-attr="content|a2">
 <meta name="theme-color" content="#0A0D14">
-<meta property="og:title" content="Clipboard RS — Clipboard Manager for Windows">
-<meta property="og:description" content="Everything you copied, one keystroke away. Seven formats · bottom sheet · full-text search · adaptive paste · local only.">
+<meta property="og:title" content="Clipboard RS — Clipboard Manager for Windows" data-i18n-attr="content|a3">
+<meta property="og:description" content="Everything you copied, one keystroke away. Seven formats · bottom sheet · full-text search · adaptive paste · local only." data-i18n-attr="content|a4">
 <meta property="og:image" content="assets/shot-overlay.png">
 <link rel="icon" href="assets/icon.png">
 <style>
@@ -32,7 +32,7 @@
     margin:0;
     background:var(--bg);
     color:var(--txt);
-    font-family:-apple-system,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;
+    font-family:-apple-system,"Segoe UI Variable Text","Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
     font-size:16px;
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
@@ -377,6 +377,13 @@
     .targets .row.head{display:none}
     .targets .row span:first-child{font-size:12px;color:var(--dim-2)}
   }
+
+  /* ---------- language switch ---------- */
+  .lang-switch{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:9px;padding:3px 5px;background:var(--panel)}
+  .lang-switch button{appearance:none;border:0;background:transparent;color:var(--dim);font:inherit;font-size:12.5px;font-weight:600;line-height:1;padding:5px 7px;border-radius:6px;cursor:pointer;transition:background .18s,color .18s}
+  .lang-switch button:hover{color:var(--txt)}
+  .lang-switch button[aria-pressed="true"]{background:var(--panel-2);color:var(--txt)}
+  .lang-switch span{color:var(--dim-2);font-size:11px}
 </style>
 </head>
 <body>
@@ -385,21 +392,23 @@
 <header id="hd">
   <div class="wrap nav">
     <a class="brand" href="#top">
-      <img src="assets/icon.png" alt="Clipboard RS icon">
+      <img src="assets/icon.png" alt="Clipboard RS icon" data-i18n-attr="alt|a5">
       <span>Clipboard RS</span>
     </a>
     <nav class="nav-links">
-      <a href="#features">Features</a>
-      <a href="#paste">Paste</a>
-      <a href="#shortcuts">Shortcuts</a>
-      <a href="#download">Download</a>
-      <a href="#faq">FAQ</a>
+      <a href="#features"><span data-i18n="t6">Features</span></a>
+      <a href="#paste"><span data-i18n="t7">Paste</span></a>
+      <a href="#shortcuts"><span data-i18n="t8">Shortcuts</span></a>
+      <a href="#download"><span data-i18n="t9">Download</span></a>
+      <a href="#faq"><span data-i18n="t10">FAQ</span></a>
       <a href="https://github.com/LancerYoung/rbclipboard" target="_blank" rel="noopener">GitHub</a>
     </nav>
-    <a class="lang" href="index.zh.html" hreflang="zh-CN" title="中文版">中文</a>
+    <div class="lang-switch" role="group" aria-label="Language / 语言">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button><span>/</span><button type="button" data-lang="zh" aria-pressed="false">中</button>
+    </div>
     <a class="btn btn-primary btn-sm" href="https://github.com/LancerYoung/rbclipboard/releases/latest/download/ClipboardRS-Setup.exe">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M4 21h16"/></svg>
-      Download
+<span data-i18n="t11">      Download</span>
     </a>
   </div>
 </header>
@@ -409,34 +418,34 @@
   <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="wrap">
-      <div class="pill reveal"><b>v0.1.0</b> Windows 10 / 11 · 64-bit · No admin rights</div>
-      <h1 class="reveal">Everything you copied,<br><span class="grad">one keystroke away</span></h1>
-      <p class="sub reveal">Clipboard RS is a clipboard manager for Windows. Text, images, files, colors, links — everything you copy is quietly kept. When you need it, slide the sheet up from the bottom edge and hit Enter.</p>
+      <div class="pill reveal"><b>v0.1.0</b><span data-i18n="t12"> Windows 10 / 11 · 64-bit · No admin rights</span></div>
+      <h1 class="reveal"><span data-i18n="t13">Everything you copied,</span><br><span class="grad"><span data-i18n="t14">one keystroke away</span></span></h1>
+      <p class="sub reveal"><span data-i18n="t15">Clipboard RS is a clipboard manager for Windows. Text, images, files, colors, links — everything you copy is quietly kept. When you need it, slide the sheet up from the bottom edge and hit Enter.</span></p>
 
       <div class="cta reveal">
         <a class="btn btn-primary" href="https://github.com/LancerYoung/rbclipboard/releases/latest/download/ClipboardRS-Setup.exe">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M4 21h16"/></svg>
-          Download installer · 17.6 MB
+<span data-i18n="t16">          Download installer · 17.6 MB</span>
         </a>
-        <a class="btn btn-ghost" href="#features">See what it does</a>
+        <a class="btn btn-ghost" href="#features"><span data-i18n="t17">See what it does</span></a>
       </div>
 
       <div class="meta reveal">
         <span>Windows 10 / 11 (x64)</span><span class="dot"></span>
-        <span>Written in pure Rust</span><span class="dot"></span>
-        <span>Stays on your machine</span><span class="dot"></span>
-        <span>Free · No ads · No telemetry</span>
+        <span><span data-i18n="t18">Written in pure Rust</span></span><span class="dot"></span>
+        <span><span data-i18n="t19">Stays on your machine</span></span><span class="dot"></span>
+        <span><span data-i18n="t20">Free · No ads · No telemetry</span></span>
       </div>
 
       <div class="hero-shot reveal">
-        <img src="assets/shot-overlay.png" alt="Clipboard RS bottom search sheet: a full-width card rail showing image and text entries" width="722" height="386">
+        <img src="assets/shot-overlay.png" alt="Clipboard RS bottom search sheet: a full-width card rail showing image and text entries" width="722" height="386" data-i18n-attr="alt|a21">
       </div>
 
       <div class="stats reveal">
-        <div class="stat"><b>7 formats</b><span>all recorded</span></div>
-        <div class="stat"><b>FTS5</b><span>full-text search</span></div>
-        <div class="stat"><b>&lt; 150ms</b><span>sheet animation</span></div>
-        <div class="stat"><b>100%</b><span>local storage</span></div>
+        <div class="stat"><b><span data-i18n="t22">7 formats</span></b><span><span data-i18n="t23">all recorded</span></span></div>
+        <div class="stat"><b>FTS5</b><span><span data-i18n="t24">full-text search</span></span></div>
+        <div class="stat"><b>&lt; 150ms</b><span><span data-i18n="t25">sheet animation</span></span></div>
+        <div class="stat"><b>100%</b><span><span data-i18n="t26">local storage</span></span></div>
       </div>
     </div>
   </section>
@@ -446,63 +455,63 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="kicker">Features</div>
-        <h2>Not a history list.<br>The one slot you can reach for.</h2>
-        <p>Hit the shortcut and a rail of cards slides up from the bottom edge. Arrow keys to walk it, Enter to drop it in. No window switching, no scrolling back through three hours of chat to find that one command.</p>
+        <h2><span data-i18n="t27">Not a history list.</span><br><span data-i18n="t28">The one slot you can reach for.</span></h2>
+        <p><span data-i18n="t29">Hit the shortcut and a rail of cards slides up from the bottom edge. Arrow keys to walk it, Enter to drop it in. No window switching, no scrolling back through three hours of chat to find that one command.</span></p>
       </div>
 
       <div class="grid g3">
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="4" rx="1.4"/><path d="M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></svg></div>
-          <h3>Seven formats, all kept</h3>
-          <p>Text, URL, color, image, files, HTML, RTF. When one copy carries several flavors, all of them are stored — the card shows the primary one, the paste picks whatever the target accepts.</p>
+          <h3><span data-i18n="t30">Seven formats, all kept</span></h3>
+          <p><span data-i18n="t31">Text, URL, color, image, files, HTML, RTF. When one copy carries several flavors, all of them are stored — the card shows the primary one, the paste picks whatever the target accepts.</span></p>
         </div>
 
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="13" width="19" height="8" rx="2.5"/><path d="M6.5 17h4"/><path d="M12 3v7"/><path d="m9 7.2 3 3 3-3"/></svg></div>
-          <h3>Bottom sheet, edge to edge</h3>
-          <p>Full display width, flush against the bottom edge, 150 ms ease-out. Acrylic blur on Windows 11; older builds fall back to translucency automatically.</p>
+          <h3><span data-i18n="t32">Bottom sheet, edge to edge</span></h3>
+          <p><span data-i18n="t33">Full display width, flush against the bottom edge, 150 ms ease-out. Acrylic blur on Windows 11; older builds fall back to translucency automatically.</span></p>
         </div>
 
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></div>
-          <h3>SQLite + FTS5 search</h3>
-          <p>Type and it filters — body text and source app are both indexed. BLAKE3 content hashing dedupes: copy the same thing ten times, get one card.</p>
+          <h3><span data-i18n="t34">SQLite + FTS5 search</span></h3>
+          <p><span data-i18n="t35">Type and it filters — body text and source app are both indexed. BLAKE3 content hashing dedupes: copy the same thing ten times, get one card.</span></p>
         </div>
 
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h9a3 3 0 0 1 0 6H8"/><path d="m11 10-3 3 3 3"/><path d="M20 17h-9a3 3 0 0 1 0-6"/></svg></div>
-          <h3>Paste that adapts</h3>
-          <p>One record is written as file, bitmap, PNG and plain text at once. Explorer takes the files, an input box takes the path, Word and chat apps take the image — the target decides.</p>
+          <h3><span data-i18n="t36">Paste that adapts</span></h3>
+          <p><span data-i18n="t37">One record is written as file, bitmap, PNG and plain text at once. Explorer takes the files, an input box takes the path, Word and chat apps take the image — the target decides.</span></p>
         </div>
 
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6 10h1.5M10 10h1.5M14 10h1.5M18 10h.5M8 14h8"/></svg></div>
-          <h3>Any key combination</h3>
-          <p><code>Ctrl+Shift+V</code> by default, but not a handful of presets: hit Record and press whatever you like. Conflicts and invalid combos are rejected on the spot; reset to default anytime.</p>
+          <h3><span data-i18n="t38">Any key combination</span></h3>
+          <p data-i18n="t39"><code>Ctrl+Shift+V</code> by default, but not a handful of presets: hit Record and press whatever you like. Conflicts and invalid combos are rejected on the spot; reset to default anytime.</p>
         </div>
 
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></div>
-          <h3>No cloud, no account</h3>
-          <p>No sign-in, no sync, no telemetry. The database and images sit in <code>%LOCALAPPDATA%</code>. Uninstall and it's gone.</p>
+          <h3><span data-i18n="t40">No cloud, no account</span></h3>
+          <p><span data-i18n="t41">No sign-in, no sync, no telemetry. The database and images sit in </span><code>%LOCALAPPDATA%</code><span data-i18n="t42">. Uninstall and it's gone.</span></p>
         </div>
 
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12z"/></svg></div>
-          <h3>Boss key</h3>
-          <p><code>Ctrl+Shift+C</code> opens Settings directly. Hide the tray icon or clear history mid-meeting without digging through three menus.</p>
+          <h3><span data-i18n="t43">Boss key</span></h3>
+          <p data-i18n="t44"><code>Ctrl+Shift+C</code> opens Settings directly. Hide the tray icon or clear history mid-meeting without digging through three menus.</p>
         </div>
 
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h3l2 2.5h8A2.5 2.5 0 0 1 21 11v6.5A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5z"/><path d="M12 11.5v5M9.6 13.9h4.8"/></svg></div>
-          <h3>Install where you want</h3>
-          <p>Pick a folder in the wizard, or pass <code>--dir</code> on the command line. Uninstall reads the recorded location back from the registry — no orphan folders.</p>
+          <h3><span data-i18n="t45">Install where you want</span></h3>
+          <p><span data-i18n="t46">Pick a folder in the wizard, or pass </span><code>--dir</code><span data-i18n="t47"> on the command line. Uninstall reads the recorded location back from the registry — no orphan folders.</span></p>
         </div>
 
         <div class="card reveal">
           <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
-          <h3>Auto-clean, favorites kept</h3>
-          <p>History keeps 180 days by default; older entries are pruned in the background. Anything tagged or starred is never touched.</p>
+          <h3><span data-i18n="t48">Auto-clean, favorites kept</span></h3>
+          <p><span data-i18n="t49">History keeps 180 days by default; older entries are pruned in the background. Anything tagged or starred is never touched.</span></p>
         </div>
       </div>
     </div>
@@ -513,26 +522,26 @@
     <div class="wrap split">
       <div class="reveal">
         <div class="kicker">Paste anywhere</div>
-        <h2>Whatever the input field is,<br>it lands</h2>
-        <p>Paste failures are rarely a broken clipboard — usually the target only accepts one format. Clipboard RS writes several formats at once and lets the target pick the one it can take.</p>
+        <h2><span data-i18n="t50">Whatever the input field is,</span><br><span data-i18n="t51">it lands</span></h2>
+        <p><span data-i18n="t52">Paste failures are rarely a broken clipboard — usually the target only accepts one format. Clipboard RS writes several formats at once and lets the target pick the one it can take.</span></p>
 
         <ul class="checklist">
-          <li><span class="tick"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span><span><b>Takes files</b> → gets the files, dropped straight into Explorer</span></li>
-          <li><span class="tick"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span><span><b>Text only</b> → gets the full path as text</span></li>
-          <li><span class="tick"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span><span><b>Source file deleted</b> → a notice at the bottom of the sheet, not a silent empty paste</span></li>
-          <li><span class="tick"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span><span><b>Paste didn't land</b> → the sheet stays open and says why</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span><span><b><span data-i18n="t53">Takes files</span></b><span data-i18n="t54"> → gets the files, dropped straight into Explorer</span></span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span><span><b><span data-i18n="t55">Text only</span></b><span data-i18n="t56"> → gets the full path as text</span></span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span><span><b><span data-i18n="t57">Source file deleted</span></b><span data-i18n="t58"> → a notice at the bottom of the sheet, not a silent empty paste</span></span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span><span><b><span data-i18n="t59">Paste didn't land</span></b><span data-i18n="t60"> → the sheet stays open and says why</span></span></li>
         </ul>
       </div>
 
       <div class="reveal">
         <div class="targets">
-          <div class="row head"><span>Target</span><span>Actually receives</span></div>
-          <div class="row"><span>Explorer / desktop</span><span>CF_HDROP files</span></div>
-          <div class="row"><span>Notepad / input fields</span><span>CF_UNICODETEXT path</span></div>
-          <div class="row"><span>Word / chat apps</span><span>CF_DIB + PNG bitmap</span></div>
-          <div class="row"><span>Browser address bar</span><span>plain text</span></div>
+          <div class="row head"><span><span data-i18n="t61">Target</span></span><span><span data-i18n="t62">Actually receives</span></span></div>
+          <div class="row"><span><span data-i18n="t63">Explorer / desktop</span></span><span><span data-i18n="t64">CF_HDROP files</span></span></div>
+          <div class="row"><span><span data-i18n="t65">Notepad / input fields</span></span><span><span data-i18n="t66">CF_UNICODETEXT path</span></span></div>
+          <div class="row"><span><span data-i18n="t67">Word / chat apps</span></span><span><span data-i18n="t68">CF_DIB + PNG bitmap</span></span></div>
+          <div class="row"><span><span data-i18n="t69">Browser address bar</span></span><span><span data-i18n="t70">plain text</span></span></div>
         </div>
-        <div class="note">Every file is checked before writing. If some are gone, the rest are still pasted — and you're told how many were missing.</div>
+        <div class="note"><span data-i18n="t71">Every file is checked before writing. If some are gone, the rest are still pasted — and you're told how many were missing.</span></div>
       </div>
     </div>
   </section>
@@ -542,13 +551,13 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="kicker">Screens</div>
-        <h2>Every setting on one page</h2>
-        <p>Language (Chinese / English), theme, light or dark, sheet height, shortcuts, launch at login, retention — changes apply instantly, no restart.</p>
+        <h2><span data-i18n="t72">Every setting on one page</span></h2>
+        <p><span data-i18n="t73">Language (Chinese / English), theme, light or dark, sheet height, shortcuts, launch at login, retention — changes apply instantly, no restart.</span></p>
       </div>
 
       <div class="shot-block reveal">
-        <img src="assets/shot-settings-en.png" alt="Clipboard RS settings page: language, theme, light/dark mode, overlay height and boss key recording" width="980" height="680">
-        <div class="shot-cap">Settings · Appearance and boss key (record any combination; conflicts rejected)</div>
+        <img src="assets/shot-settings-en.png" alt="Clipboard RS settings page: language, theme, light/dark mode, overlay height and boss key recording" width="980" height="680" data-i18n-attr="alt|a74,src|a75">
+        <div class="shot-cap"><span data-i18n="t76">Settings · Appearance and boss key (record any combination; conflicts rejected)</span></div>
       </div>
     </div>
   </section>
@@ -558,17 +567,17 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="kicker">Shortcuts</div>
-        <h2>Hands never leave the keyboard</h2>
-        <p>Once the sheet is up, arrows walk the cards and number keys paste the first nine directly.</p>
+        <h2><span data-i18n="t77">Hands never leave the keyboard</span></h2>
+        <p><span data-i18n="t78">Once the sheet is up, arrows walk the cards and number keys paste the first nine directly.</span></p>
       </div>
 
       <div class="keys">
-        <div class="key-row reveal"><span>Show / hide the sheet</span><div class="kbds"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>V</kbd></div></div>
-        <div class="key-row reveal"><span>Open settings</span><div class="kbds"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>C</kbd></div></div>
-        <div class="key-row reveal"><span>Move between cards</span><div class="kbds"><kbd>←</kbd><kbd>→</kbd></div></div>
-        <div class="key-row reveal"><span>Paste item 1–9 directly</span><div class="kbds"><kbd>Ctrl</kbd><kbd>1</kbd><span style="color:var(--dim-2)">…</span><kbd>9</kbd></div></div>
-        <div class="key-row reveal"><span>Copy selection to clipboard</span><div class="kbds"><kbd>Enter</kbd></div></div>
-        <div class="key-row reveal"><span>Dismiss the sheet</span><div class="kbds"><kbd>Esc</kbd></div></div>
+        <div class="key-row reveal"><span><span data-i18n="t79">Show / hide the sheet</span></span><div class="kbds"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>V</kbd></div></div>
+        <div class="key-row reveal"><span><span data-i18n="t80">Open settings</span></span><div class="kbds"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>C</kbd></div></div>
+        <div class="key-row reveal"><span><span data-i18n="t81">Move between cards</span></span><div class="kbds"><kbd>←</kbd><kbd>→</kbd></div></div>
+        <div class="key-row reveal"><span><span data-i18n="t82">Paste item 1–9 directly</span></span><div class="kbds"><kbd>Ctrl</kbd><kbd>1</kbd><span style="color:var(--dim-2)">…</span><kbd>9</kbd></div></div>
+        <div class="key-row reveal"><span><span data-i18n="t83">Copy selection to clipboard</span></span><div class="kbds"><kbd>Enter</kbd></div></div>
+        <div class="key-row reveal"><span><span data-i18n="t84">Dismiss the sheet</span></span><div class="kbds"><kbd>Esc</kbd></div></div>
       </div>
     </div>
   </section>
@@ -578,31 +587,31 @@
     <div class="wrap">
       <div class="download-card reveal">
         <div>
-          <h2>Download Clipboard RS</h2>
+          <h2><span data-i18n="t85">Download Clipboard RS</span></h2>
           <div class="dl-meta">
-            <span>Version 0.1.0</span><span>·</span><span>17.6 MB</span><span>·</span><span>Windows x64</span>
+            <span><span data-i18n="t86">Version 0.1.0</span></span><span>·</span><span>17.6 MB</span><span>·</span><span>Windows x64</span>
           </div>
           <ol class="steps">
-            <li>Download <span class="mono" style="color:#BFD3F5">ClipboardRS-Setup.exe</span></li>
-            <li>Run it — click “Change folder…” if you want another location</li>
-            <li>Desktop and Start menu shortcuts are created for you</li>
+            <li><span data-i18n="t87">Download </span><span class="mono" style="color:#BFD3F5">ClipboardRS-Setup.exe</span></li>
+            <li><span data-i18n="t88">Run it — click “Change folder…” if you want another location</span></li>
+            <li><span data-i18n="t89">Desktop and Start menu shortcuts are created for you</span></li>
           </ol>
           <div class="cta" style="justify-content:flex-start;margin-top:28px">
             <a class="btn btn-primary" href="https://github.com/LancerYoung/rbclipboard/releases/latest/download/ClipboardRS-Setup.exe">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M4 21h16"/></svg>
-              Download installer
+<span data-i18n="t90">              Download installer</span>
             </a>
-            <a class="btn btn-ghost" href="https://github.com/LancerYoung/rbclipboard/releases" target="_blank" rel="noopener">All releases</a>
+            <a class="btn btn-ghost" href="https://github.com/LancerYoung/rbclipboard/releases" target="_blank" rel="noopener"><span data-i18n="t91">All releases</span></a>
           </div>
           <div class="meta" style="justify-content:flex-start;margin-top:16px">
-            <span>No admin rights</span><span class="dot"></span>
-            <span>Installs to <span class="mono">%LOCALAPPDATA%\Programs</span></span>
+            <span><span data-i18n="t92">No admin rights</span></span><span class="dot"></span>
+            <span><span data-i18n="t93">Installs to </span><span class="mono">%LOCALAPPDATA%\Programs</span></span>
           </div>
         </div>
 
         <div class="install-shot">
-          <img src="assets/shot-installer.png" alt="Clipboard RS installer: shows the target folder and offers to change it" width="382" height="322">
-          <div class="cap">Installer · custom folder supported</div>
+          <img src="assets/shot-installer.png" alt="Clipboard RS installer: shows the target folder and offers to change it" width="382" height="322" data-i18n-attr="alt|a94">
+          <div class="cap"><span data-i18n="t95">Installer · custom folder supported</span></div>
         </div>
       </div>
     </div>
@@ -612,11 +621,11 @@
   <section style="padding-top:0">
     <div class="wrap">
       <div class="support reveal">
-        <div class="qr"><img src="assets/qr.png" alt="WeChat donation QR code" width="570" height="570"></div>
+        <div class="qr"><img src="assets/qr.png" alt="WeChat donation QR code" width="570" height="570" data-i18n-attr="alt|a96"></div>
         <div>
-          <h3>Thanks for using this little tool</h3>
-          <p>Clipboard RS is built in spare time and stays free, ad-free and offline. If it saves you a few minutes a day, you're welcome to buy the author a coffee.</p>
-          <p class="tiny">Donating is entirely optional and unlocks nothing.</p>
+          <h3><span data-i18n="t97">Thanks for using this little tool</span></h3>
+          <p><span data-i18n="t98">Clipboard RS is built in spare time and stays free, ad-free and offline. If it saves you a few minutes a day, you're welcome to buy the author a coffee.</span></p>
+          <p class="tiny"><span data-i18n="t99">Donating is entirely optional and unlocks nothing.</span></p>
         </div>
       </div>
     </div>
@@ -627,33 +636,33 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="kicker">FAQ</div>
-        <h2>A few things people ask</h2>
+        <h2><span data-i18n="t100">A few things people ask</span></h2>
       </div>
 
       <div class="faq">
         <details class="reveal">
-          <summary>Does it work on Windows 10?</summary>
-          <div class="ans"><p>Yes. Windows 11 22H2 and later get system acrylic; Windows 10 falls back to a translucent background. Features are identical on both.</p></div>
+          <summary><span data-i18n="t101">Does it work on Windows 10?</span></summary>
+          <div class="ans"><p><span data-i18n="t102">Yes. Windows 11 22H2 and later get system acrylic; Windows 10 falls back to a translucent background. Features are identical on both.</span></p></div>
         </details>
         <details class="reveal">
-          <summary>Where is my data? Does it get uploaded?</summary>
-          <div class="ans"><p>All of it lives in <span class="mono">%LOCALAPPDATA%\clipboard-rs</span>: <span class="mono">clipboard.db</span> is a SQLite database in WAL mode, <span class="mono">blobs\</span> holds the original images. The app makes no network requests and has no accounts.</p></div>
+          <summary><span data-i18n="t103">Where is my data? Does it get uploaded?</span></summary>
+          <div class="ans"><p><span data-i18n="t104">All of it lives in </span><span class="mono"><span data-i18n="t105">%LOCALAPPDATA%\clipboard-rs</span></span><span data-i18n="t106">: </span><span class="mono">clipboard.db</span><span data-i18n="t107"> is a SQLite database in WAL mode, </span><span class="mono">blobs\</span><span data-i18n="t108"> holds the original images. The app makes no network requests and has no accounts.</span></p></div>
         </details>
         <details class="reveal">
-          <summary>Why does pasting do nothing in some apps?</summary>
-          <div class="ans"><p>Check whether the sheet closed by itself. If it did, the paste went through; if it's still open, it failed and the reason is shown at the bottom of the sheet. Most inputs accept the multi-format write — a few terminal emulators only accept their own paste gesture.</p></div>
+          <summary><span data-i18n="t109">Why does pasting do nothing in some apps?</span></summary>
+          <div class="ans"><p><span data-i18n="t110">Check whether the sheet closed by itself. If it did, the paste went through; if it's still open, it failed and the reason is shown at the bottom of the sheet. Most inputs accept the multi-format write — a few terminal emulators only accept their own paste gesture.</span></p></div>
         </details>
         <details class="reveal">
-          <summary>Can I choose the install directory?</summary>
-          <div class="ans"><p>Yes. Click “Change folder…” in the wizard, or pass <span class="mono">ClipboardRS-Setup.exe --dir D:\Apps\ClipboardRS</span> on the command line. Forward slashes are normalized to backslashes automatically.</p></div>
+          <summary><span data-i18n="t111">Can I choose the install directory?</span></summary>
+          <div class="ans"><p><span data-i18n="t112">Yes. Click “Change folder…” in the wizard, or pass </span><span class="mono">ClipboardRS-Setup.exe --dir D:\Apps\ClipboardRS</span><span data-i18n="t113"> on the command line. Forward slashes are normalized to backslashes automatically.</span></p></div>
         </details>
         <details class="reveal">
-          <summary>How do I uninstall completely?</summary>
-          <div class="ans"><p>Settings → Apps → Installed apps, or run the installer again. Uninstall removes program files from the recorded location; history stays in <span class="mono">%LOCALAPPDATA%\clipboard-rs</span> — delete that folder for a full wipe.</p></div>
+          <summary><span data-i18n="t114">How do I uninstall completely?</span></summary>
+          <div class="ans"><p><span data-i18n="t115">Settings → Apps → Installed apps, or run the installer again. Uninstall removes program files from the recorded location; history stays in </span><span class="mono">%LOCALAPPDATA%\clipboard-rs</span><span data-i18n="t116"> — delete that folder for a full wipe.</span></p></div>
         </details>
         <details class="reveal">
-          <summary>Is it open source?</summary>
-          <div class="ans"><p>No. Only compiled installers are published here, no source code. The installer is free for personal and commercial work, but may not be reverse-engineered, rebranded or resold.</p></div>
+          <summary><span data-i18n="t117">Is it open source?</span></summary>
+          <div class="ans"><p><span data-i18n="t118">No. Only compiled installers are published here, no source code. The installer is free for personal and commercial work, but may not be reverse-engineered, rebranded or resold.</span></p></div>
         </details>
       </div>
     </div>
@@ -664,14 +673,14 @@
   <div class="wrap foot">
     <div>
       <div style="color:var(--txt);font-weight:600;margin-bottom:6px">Clipboard RS 0.1.0</div>
-      <div class="disclaimer">Closed-source distribution, installers only. © 2026 Clipboard RS. Runs on Windows 10/11 x64; installing and running requires no admin rights.</div>
+      <div class="disclaimer"><span data-i18n="t119">Closed-source distribution, installers only. © 2026 Clipboard RS. Runs on Windows 10/11 x64; installing and running requires no admin rights.</span></div>
     </div>
     <div class="foot-links">
-      <a href="#features">Features</a>
-      <a href="#download">Download</a>
-      <a href="#faq">FAQ</a>
+      <a href="#features"><span data-i18n="t120">Features</span></a>
+      <a href="#download"><span data-i18n="t121">Download</span></a>
+      <a href="#faq"><span data-i18n="t122">FAQ</span></a>
       <a href="https://github.com/LancerYoung/rbclipboard" target="_blank" rel="noopener">GitHub</a>
-      <a href="index.zh.html" hreflang="zh-CN">中文</a>
+      <a href="#" data-lang-link="zh" hreflang="zh-CN">中文</a>
     </div>
   </div>
 </footer>
@@ -701,5 +710,70 @@
     items.forEach(function (el) { io.observe(el); });
   }
 </script>
+
+<script>
+(function () {
+  var EN = {"t1": "Clipboard RS — Clipboard Manager for Windows", "a2": "Clipboard RS is a clipboard manager for Windows, written in pure Rust: seven formats recorded, a bottom-edge search sheet, full-text search, and paste that adapts to any input field. Everything stays on your machine.", "a3": "Clipboard RS — Clipboard Manager for Windows", "a4": "Everything you copied, one keystroke away. Seven formats · bottom sheet · full-text search · adaptive paste · local only.", "a5": "Clipboard RS icon", "t6": "Features", "t7": "Paste", "t8": "Shortcuts", "t9": "Download", "t10": "FAQ", "t11": "      Download", "t12": " Windows 10 / 11 · 64-bit · No admin rights", "t13": "Everything you copied,", "t14": "one keystroke away", "t15": "Clipboard RS is a clipboard manager for Windows. Text, images, files, colors, links — everything you copy is quietly kept. When you need it, slide the sheet up from the bottom edge and hit Enter.", "t16": "          Download installer · 17.6 MB", "t17": "See what it does", "t18": "Written in pure Rust", "t19": "Stays on your machine", "t20": "Free · No ads · No telemetry", "a21": "Clipboard RS bottom search sheet: a full-width card rail showing image and text entries", "t22": "7 formats", "t23": "all recorded", "t24": "full-text search", "t25": "sheet animation", "t26": "local storage", "t27": "Not a history list.", "t28": "The one slot you can reach for.", "t29": "Hit the shortcut and a rail of cards slides up from the bottom edge. Arrow keys to walk it, Enter to drop it in. No window switching, no scrolling back through three hours of chat to find that one command.", "t30": "Seven formats, all kept", "t31": "Text, URL, color, image, files, HTML, RTF. When one copy carries several flavors, all of them are stored — the card shows the primary one, the paste picks whatever the target accepts.", "t32": "Bottom sheet, edge to edge", "t33": "Full display width, flush against the bottom edge, 150 ms ease-out. Acrylic blur on Windows 11; older builds fall back to translucency automatically.", "t34": "SQLite + FTS5 search", "t35": "Type and it filters — body text and source app are both indexed. BLAKE3 content hashing dedupes: copy the same thing ten times, get one card.", "t36": "Paste that adapts", "t37": "One record is written as file, bitmap, PNG and plain text at once. Explorer takes the files, an input box takes the path, Word and chat apps take the image — the target decides.", "t38": "Any key combination", "t39": "<code>Ctrl+Shift+V</code> by default, but not a handful of presets: hit Record and press whatever you like. Conflicts and invalid combos are rejected on the spot; reset to default anytime.", "t40": "No cloud, no account", "t41": "No sign-in, no sync, no telemetry. The database and images sit in ", "t42": ". Uninstall and it's gone.", "t43": "Boss key", "t44": "<code>Ctrl+Shift+C</code> opens Settings directly. Hide the tray icon or clear history mid-meeting without digging through three menus.", "t45": "Install where you want", "t46": "Pick a folder in the wizard, or pass ", "t47": " on the command line. Uninstall reads the recorded location back from the registry — no orphan folders.", "t48": "Auto-clean, favorites kept", "t49": "History keeps 180 days by default; older entries are pruned in the background. Anything tagged or starred is never touched.", "t50": "Whatever the input field is,", "t51": "it lands", "t52": "Paste failures are rarely a broken clipboard — usually the target only accepts one format. Clipboard RS writes several formats at once and lets the target pick the one it can take.", "t53": "Takes files", "t54": " → gets the files, dropped straight into Explorer", "t55": "Text only", "t56": " → gets the full path as text", "t57": "Source file deleted", "t58": " → a notice at the bottom of the sheet, not a silent empty paste", "t59": "Paste didn't land", "t60": " → the sheet stays open and says why", "t61": "Target", "t62": "Actually receives", "t63": "Explorer / desktop", "t64": "CF_HDROP files", "t65": "Notepad / input fields", "t66": "CF_UNICODETEXT path", "t67": "Word / chat apps", "t68": "CF_DIB + PNG bitmap", "t69": "Browser address bar", "t70": "plain text", "t71": "Every file is checked before writing. If some are gone, the rest are still pasted — and you're told how many were missing.", "t72": "Every setting on one page", "t73": "Language (Chinese / English), theme, light or dark, sheet height, shortcuts, launch at login, retention — changes apply instantly, no restart.", "a74": "Clipboard RS settings page: language, theme, light/dark mode, overlay height and boss key recording", "a75": "assets/shot-settings-en.png", "t76": "Settings · Appearance and boss key (record any combination; conflicts rejected)", "t77": "Hands never leave the keyboard", "t78": "Once the sheet is up, arrows walk the cards and number keys paste the first nine directly.", "t79": "Show / hide the sheet", "t80": "Open settings", "t81": "Move between cards", "t82": "Paste item 1–9 directly", "t83": "Copy selection to clipboard", "t84": "Dismiss the sheet", "t85": "Download Clipboard RS", "t86": "Version 0.1.0", "t87": "Download ", "t88": "Run it — click “Change folder…” if you want another location", "t89": "Desktop and Start menu shortcuts are created for you", "t90": "              Download installer", "t91": "All releases", "t92": "No admin rights", "t93": "Installs to ", "a94": "Clipboard RS installer: shows the target folder and offers to change it", "t95": "Installer · custom folder supported", "a96": "WeChat donation QR code", "t97": "Thanks for using this little tool", "t98": "Clipboard RS is built in spare time and stays free, ad-free and offline. If it saves you a few minutes a day, you're welcome to buy the author a coffee.", "t99": "Donating is entirely optional and unlocks nothing.", "t100": "A few things people ask", "t101": "Does it work on Windows 10?", "t102": "Yes. Windows 11 22H2 and later get system acrylic; Windows 10 falls back to a translucent background. Features are identical on both.", "t103": "Where is my data? Does it get uploaded?", "t104": "All of it lives in ", "t105": "%LOCALAPPDATA%\\clipboard-rs", "t106": ": ", "t107": " is a SQLite database in WAL mode, ", "t108": " holds the original images. The app makes no network requests and has no accounts.", "t109": "Why does pasting do nothing in some apps?", "t110": "Check whether the sheet closed by itself. If it did, the paste went through; if it's still open, it failed and the reason is shown at the bottom of the sheet. Most inputs accept the multi-format write — a few terminal emulators only accept their own paste gesture.", "t111": "Can I choose the install directory?", "t112": "Yes. Click “Change folder…” in the wizard, or pass ", "t113": " on the command line. Forward slashes are normalized to backslashes automatically.", "t114": "How do I uninstall completely?", "t115": "Settings → Apps → Installed apps, or run the installer again. Uninstall removes program files from the recorded location; history stays in ", "t116": " — delete that folder for a full wipe.", "t117": "Is it open source?", "t118": "No. Only compiled installers are published here, no source code. The installer is free for personal and commercial work, but may not be reverse-engineered, rebranded or resold.", "t119": "Closed-source distribution, installers only. © 2026 Clipboard RS. Runs on Windows 10/11 x64; installing and running requires no admin rights.", "t120": "Features", "t121": "Download", "t122": "FAQ"};
+  var ZH = {"t1": "Clipboard RS — Windows 剪贴板管理器", "a2": "Clipboard RS 是一款纯 Rust 编写的 Windows 剪贴板管理器：多格式记录、底部搜索浮层、全文检索、智能回写，数据全部留在本地。", "a3": "Clipboard RS — Windows 剪贴板管理器", "a4": "复制过的东西，都在这儿。多格式记录 · 底部浮层 · 全文检索 · 智能回写 · 纯本地存储。", "a5": "Clipboard RS 图标", "t6": "功能", "t7": "回写适配", "t8": "快捷键", "t9": "下载", "t10": "常见问题", "t11": "      下载", "t12": " Windows 10 / 11 · 64 位 · 免安装权限", "t13": "复制过的东西，", "t14": "按一下就回来", "t15": "Clipboard RS 是给 Windows 做的剪贴板管理器。文本、图片、文件、颜色、链接，复制过的每一样都被安静地记下来；要用的那一刻，从屏幕底部划上来，回车就贴进去。", "t16": "          下载安装包 · 17.6 MB", "t17": "看看能做什么", "t18": "纯 Rust 编写", "t19": "数据只存本地", "t20": "永久免费 · 无广告 · 不联网", "a21": "Clipboard RS 底部搜索浮层：整屏宽度的卡片流，展示图片与文本条目", "t22": "7 类", "t23": "剪贴板格式", "t24": "全文检索", "t25": "浮层弹起动画", "t26": "本地存储", "t27": "不是历史记录列表，", "t28": "是伸手就能拿到的那一格", "t29": "按下快捷键，屏幕底部划出一条卡片流，键盘走位、回车落子。不用切窗口，不用翻聊天记录找三小时前那条命令。", "t30": "七种格式全收", "t31": "文本、URL、颜色、图片、文件、HTML、RTF。一次复制带多种格式时全部保存，卡片按主类型展示，粘的时候按目标挑。", "t32": "底部浮层，贴边弹起", "t33": "整屏宽度、严丝合缝贴屏幕底边，150ms 缓出滑入。Win11 走系统级亚克力毛玻璃，老系统自动退化成半透明。", "t34": "SQLite + FTS5 检索", "t35": "输入即搜，正文与来源程序一起索引。BLAKE3 内容指纹去重，同一条复制十次也只有一张卡。", "t36": "回写看人下菜", "t37": "一条记录同时写成文件、位图、PNG 和纯文本。资源管理器拿文件，输入框拿路径，Word 和聊天窗口拿图片——由对方自己挑。", "t38": "任意组合键", "t39": "默认 <code>Ctrl+Shift+V</code>，但不止几种预设：点「录制」，想按什么就按什么，冲突或非法组合当场拒绝，随时恢复默认。", "t40": "不上传、不联网", "t41": "没有账号，没有云同步，没有遥测。数据库和图片都躺在 ", "t42": " 里，卸载即可清空。", "t43": "老板键", "t44": "默认 <code>Ctrl+Shift+C</code> 直开设置窗口。开会时想临时关掉托盘图标、清掉历史，不用翻三层菜单。", "t45": "装哪儿你说了算", "t46": "安装向导里可以「更改文件夹…」，也支持 ", "t47": " 命令行指定。卸载按注册表记录的位置反查，不留空目录。", "t48": "自动清理，收藏除外", "t49": "历史默认留 180 天，超期条目后台悄悄清掉。打了标签或收藏的，永远不动。", "t50": "不管什么样的输入框，", "t51": "都能贴进去", "t52": "粘贴失败最常见的原因不是剪贴板坏了，而是目标程序只认某一种格式。Clipboard RS 一次写入多种格式，让目标自己挑能接受的那一种。", "t53": "能收文件", "t54": " → 直接给文件，资源管理器里一贴就落盘", "t55": "只能收文本", "t56": " → 给完整路径，输入框里就是那串地址", "t57": "原文件没了", "t58": " → 浮层底部直接提示，不会默默粘个空", "t59": "粘贴没成功", "t60": " → 浮层不消失，失败原因留在原地说清楚", "t61": "目标程序", "t62": "实际拿到", "t63": "资源管理器 / 桌面", "t64": "CF_HDROP 文件", "t65": "记事本 / 输入框", "t66": "CF_UNICODETEXT 路径", "t67": "Word / 聊天工具", "t68": "CF_DIB + PNG 位图", "t69": "浏览器地址栏", "t70": "文本", "t71": "写入前会逐个校验文件是否还存在。部分文件丢失时，把还能贴的那部分贴进去，并告诉你少了几个。", "t72": "该有的设置，都在一页里", "t73": "界面语言（中 / 英）、皮肤、明暗、浮层高度、快捷键、开机自启、历史保留——改完立即生效，不用重启。", "a74": "Clipboard RS 设置页：界面语言、皮肤、明暗模式、浮层高度与老板键录制", "a75": "assets/shot-settings.png", "t76": "设置页 · 外观与老板键（可录制任意组合键，冲突当场拒绝）", "t77": "手不用离开键盘", "t78": "浮层出来以后，方向键走卡片，数字键直贴前九条。", "t79": "唤起 / 隐藏浮层", "t80": "直接打开设置", "t81": "左右选择卡片", "t82": "直接粘贴第 1–9 条", "t83": "复制选中项到剪贴板", "t84": "关闭浮层", "t85": "下载 Clipboard RS", "t86": "版本 0.1.0", "t87": "下载 ", "t88": "双击运行，可点「更改文件夹…」换个位置", "t89": "装完自动创建桌面与开始菜单快捷方式", "t90": "              下载安装包", "t91": "所有版本", "t92": "免管理员权限", "t93": "默认装到 ", "a94": "Clipboard RS 安装向导：显示目标文件夹，可更改文件夹位置", "t95": "安装向导 · 可更改文件夹", "a96": "微信赞赏码", "t97": "谢谢你用这个小工具", "t98": "Clipboard RS 是业余时间写的，永久免费、无广告、不联网。如果它每天帮你省下几分钟，欢迎扫码请作者喝杯咖啡。", "t99": "赞赏完全自愿，不影响任何功能。", "t100": "几个常被问到的问题", "t101": "支持 Windows 10 吗？", "t102": "支持。Win11 22H2 及以上用系统级亚克力毛玻璃，Win10 上自动退化为半透明背景，功能完全一致。", "t103": "数据存在哪儿？会上传吗？", "t104": "全部在 ", "t105": "%LOCALAPPDATA%\\clipboard-rs\\", "t106": "：", "t107": " 是 SQLite 数据库（WAL 模式），", "t108": " 放图片原图。程序没有任何网络请求，也没有账号体系。", "t109": "为什么粘贴到某些程序里没反应？", "t110": "先确认目标窗口拿到的是哪种格式。Clipboard RS 会同时写文件、位图、PNG 和文本，绝大多数输入框都能接住；如果浮层没有自动收起，说明这次粘贴没成功，浮层底部会给出原因。", "t111": "能指定安装目录吗？", "t112": "可以。安装向导里点「更改文件夹…」选一个位置，或者用命令行 ", "t113": "。正斜杠会自动规范成反斜杠。", "t114": "怎么彻底卸载？", "t115": "在「设置 → 应用 → 已安装的应用」里卸载，或再次运行安装包选择卸载。卸载会按注册表记录的安装位置删除程序文件，历史数据在 ", "t116": "，需要的话手动删掉这个目录即可。", "t117": "是开源软件吗？", "t118": "不是。这里只发布编译好的安装包，不提供源码。安装包可以自由用于个人和工作场景，但不可反编译、二次分发或用于商业销售。", "t119": "闭源分发，仅提供安装包。© 2026 Clipboard RS. 使用 Windows 10/11 x64，安装与运行不需要管理员权限。", "t120": "功能", "t121": "下载", "t122": "常见问题"};
+  var KEY = 'clipboard-rs-lang';
+  var lang = 'en';
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    var saved = localStorage.getItem(KEY);
+    if (q === 'zh' || q === 'en') lang = q;
+    else if (saved === 'zh' || saved === 'en') lang = saved;
+    else if (/^zh/i.test(navigator.language)) lang = 'zh';
+  } catch (e) {}
+
+  var META = {
+    title: { en: 'Clipboard RS — Clipboard Manager for Windows', zh: 'Clipboard RS — Windows 剪贴板管理器' },
+    desc: { en: 'Clipboard RS is a clipboard manager for Windows, written in pure Rust: seven formats recorded, a bottom-edge search sheet, full-text search, and paste that adapts to any input field. Everything stays on your machine.', zh: 'Clipboard RS 是一款纯 Rust 编写的 Windows 剪贴板管理器：多格式记录、底部搜索浮层、全文检索、智能回写，数据全部留在本地。' },
+    ogtitle: { en: 'Clipboard RS — Clipboard Manager for Windows', zh: 'Clipboard RS — Windows 剪贴板管理器' },
+    ogdesc: { en: 'Everything you copied, one keystroke away. Seven formats · bottom sheet · full-text search · adaptive paste · local only.', zh: '复制过的东西，都在这儿。多格式记录 · 底部浮层 · 全文检索 · 智能回写 · 纯本地存储。' }
+  };
+
+  function setLang(next) {
+    lang = next;
+    var dict = next === 'zh' ? ZH : EN;
+    document.documentElement.lang = next === 'zh' ? 'zh-CN' : 'en';
+    document.title = META.title[next];
+    var d = document.querySelector('meta[name="description"]');
+    if (d) d.content = META.desc[next];
+    var ot = document.querySelector('meta[property="og:title"]');
+    if (ot) ot.content = META.ogtitle[next];
+    var od = document.querySelector('meta[property="og:description"]');
+    if (od) od.content = META.ogdesc[next];
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var v = dict[el.getAttribute('data-i18n')];
+      if (v !== undefined) el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
+      el.getAttribute('data-i18n-attr').split(',').forEach(function (pair) {
+        var parts = pair.split('|');
+        var v = dict[parts[1]];
+        if (v !== undefined) el.setAttribute(parts[0], v);
+      });
+    });
+    document.querySelectorAll('[data-lang]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === next));
+    });
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    try {
+      var u = new URL(location.href);
+      if (next === 'zh') u.searchParams.set('lang', 'zh');
+      else u.searchParams.delete('lang');
+      history.replaceState(null, '', u.href);
+    } catch (e) {}
+  }
+  document.querySelectorAll('[data-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+  });
+  document.querySelectorAll('[data-lang-link]').forEach(function (a) {
+    a.addEventListener('click', function (ev) { ev.preventDefault(); setLang(a.getAttribute('data-lang-link')); });
+  });
+  setLang(lang);
+})();
+</script>
+
 </body>
 </html>

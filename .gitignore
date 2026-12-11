@@ -1,0 +1,12 @@
+# 杜绝源码误入对外仓库
+*.rs
+Cargo.toml
+Cargo.lock
+/target/
+/src/
+/crates/
+/clipboard-rs/
+
+# 保留安装包
+!dist/
+!dist/*.exe
